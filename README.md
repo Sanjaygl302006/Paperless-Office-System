@@ -14,9 +14,9 @@ The **Paperless Office System** is a modern, privacy-focused, web-based digital 
 
 - 🌳 **Real-Time Eco-Impact Tracker**: Live counter displaying documents saved, estimated paper sheets saved, trees preserved, and CO₂ offset.
 - 📁 **Complete Document Management**: Organize invoices, contracts, receipts, reports, notes, and personal documents with titles, categories, and tags.
-- 📎 **Drag-and-Drop File Attachments**: Attach images, PDFs, and text files directly to document records stored locally in your browser.
+- 📎 **Drag-and-Drop File Attachments**: Attach images, PDFs, and text files (up to 5 MB per file) directly to document records stored locally in your browser.
 - 🔍 **Instant Search & Multi-Filter**: Filter by categories, tags, or search across document names and notes instantly.
-- 📌 **Pinning & Sorting**: Pin important documents to the top of your workspace and sort by date, title, or file size.
+- 📌 **Pinning, Sorting & View Modes**: Pin important documents to the top, sort by date, title, or file size, and switch between Grid and List views.
 - 🖼️ **Interactive Document Preview**: View documents, read notes, and preview attached images or download files directly from modal overlays.
 - 📦 **Data Backup & Restore**: Export all office data to JSON backups and restore them seamlessly anytime.
 - 🌓 **Dark & Light Themes**: Built-in eco-friendly dark and light UI themes with instant persistence.
@@ -53,8 +53,10 @@ npx serve .
 2. Select a **Category** (e.g., *Report*, *Invoice*, *Contract*).
 3. Add **Tags** separated by commas (e.g., *audit, 2026, finance*).
 4. Enter document notes or text content.
-5. (Optional) Drag and drop an attached file (image or PDF) into the upload area.
+5. (Optional) Drag and drop an attached file (image, PDF, or text up to 5 MB) into the upload area.
 6. Click **🌱 Save & Digitize**.
+
+> **Note:** On first launch, the workspace is pre-populated with three sample eco-documents so you can explore filtering, pinning, and impact tracking right away.
 
 ---
 
@@ -91,6 +93,8 @@ Paperless Office System/
 ├── PRIVACY_POLICY.md   # Markdown version of Privacy Policy
 ├── PRD.md              # Product Requirements Document
 ├── TRD.md              # Technical Requirements Document
+├── implementation_plan.md # Architecture & implementation plan
+├── walkthrough.md      # Feature walkthrough & verification notes
 └── README.md           # Project documentation & guide
 ```
 
@@ -103,4 +107,3 @@ This project is licensed under the **MIT License**. Free to use, modify, and dis
 ---
 
 *Together, let's reduce paper waste and protect our forests! 🌿*
-# Paperless-Office-System
